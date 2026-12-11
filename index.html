@@ -160,49 +160,43 @@ h2::before{content:"";width:.9rem;height:.9rem;background:var(--gold);rotate:45d
 .qr .btn.fill{background:var(--ruby);border-color:var(--ruby)}
 .qr .btn.fill:hover{background:var(--gold);border-color:var(--gold);color:var(--night)}
 /* social cards */
-.lead{font-size:1.2rem;margin:-1rem 0 2rem;max-width:40rem}
-.socials{display:flex;flex-direction:column;gap:2rem}
-.soc{width:max(var(--w,100%),270px);margin-left:min(var(--x,0%),calc(100% - max(var(--w,100%),270px)))}
-.fb{--w:58%;--x:0%}.xx{--w:30%;--x:10%}.wa{--w:84%;--x:16%}
-@media(max-width:760px){.soc{width:100%;margin-left:0}}
-.soc{--c:#1877F2;--cv:var(--c);background:var(--ivory);color:var(--night);border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4);transition:translate .25s}
-.soc:hover{translate:0 -6px}
-.cover{height:90px;background:var(--cv)}
-.soc .body{padding:0 1.4rem 1.5rem}
-.av{position:relative;display:grid;place-items:center;width:84px;height:84px;margin-top:-42px;border-radius:50%;border:5px solid var(--ivory);background:linear-gradient(135deg,var(--c),var(--night));overflow:hidden;color:#fff}
+.ctop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;margin:-1rem 0 2rem}
+.lead{font-size:1.2rem;max-width:40rem}
+.socials{display:grid;grid-template-columns:1fr;gap:1.6rem}
+@media(min-width:700px){.socials{grid-template-columns:1fr 1fr}.socials .wa{grid-column:1/-1}}
+.soc{--c:#1877F2;--cv:var(--c);position:relative;display:flex;flex-direction:column;background:var(--ivory);color:var(--night);border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4),0 0 0 2px rgba(240,185,75,.3);transition:translate .25s,box-shadow .25s}
+.soc:hover{translate:0 -6px;box-shadow:0 26px 54px rgba(0,0,0,.5),0 0 0 2px var(--gold)}
+.cover{height:96px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.14) 0 2px,transparent 2px 16px),var(--cv)}
+.soc .body{display:flex;flex-direction:column;flex:1;padding:0 1.4rem 1.5rem}
+.soc .body .go{margin-top:auto}
+.soc .body p:nth-of-type(2){margin-bottom:1.1rem}
+.av{position:relative;display:grid;place-items:center;width:92px;height:92px;margin-top:-46px;border-radius:50%;border:5px solid var(--ivory);background:linear-gradient(135deg,var(--c),var(--night));overflow:hidden;color:#fff}
 .av .m{font:900 2rem var(--serif)}
 .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .av.ok .m,.bi.ok .m{visibility:hidden}
-.soc h3{font-family:var(--serif);font-size:1.5rem;line-height:1.2;margin-top:.6rem}
+.soc h3{font-family:var(--serif);font-size:1.6rem;line-height:1.2;margin-top:.6rem}
 .soc p{opacity:.75;font-size:1rem;word-break:break-all}
 .go{display:flex;align-items:center;justify-content:center;gap:.7rem;margin-top:1.1rem;padding:.8rem 1rem;border-radius:999px;background:var(--c);color:#fff;font-weight:600;text-decoration:none;transition:filter .2s}
 .go:hover{filter:brightness(1.2)}
 .bi{position:relative;display:inline-grid;place-items:center;width:28px;height:28px;font-weight:900}
 .bi img{position:absolute;inset:0;width:100%;height:100%}
 .fb{--c:#1877F2;--cv:linear-gradient(120deg,#1877F2,#0A3A8C)}
-.fb .cover{height:110px}
-.fb .av{width:96px;height:96px;margin-top:-48px}
-.fb h3{font-size:1.7rem}
-.fb .go{font-size:1.1rem;padding:.85rem 1rem}
 .ig{--c:#D62976;--cv:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
 .tt{--c:#111;--cv:linear-gradient(120deg,#25F4EE,#111 50%,#FE2C55)}
 .xx{--c:#000;--cv:linear-gradient(120deg,#444,#000)}
-.xx .cover{height:70px}
-.xx .av{width:68px;height:68px;margin-top:-34px;border-width:4px}
-.xx .body{padding:0 1.2rem 1.2rem}
-.xx h3{font-size:1.25rem}
-.xx p{font-size:.9rem}
-.xx .go{font-size:.95rem;padding:.65rem .9rem;margin-top:.9rem}
 .mini{display:flex;gap:.7rem}
 .mb{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--cv);text-decoration:none;color:#fff;transition:translate .2s}
 .mb:hover{translate:0 -3px}
 .mb .bi{width:20px;height:20px}
-.wa{background:linear-gradient(120deg,#075E54,#128C4A);color:#fff;display:grid;gap:1.4rem;padding:1.6rem;align-items:center}
-@media(min-width:700px){.wa{grid-template-columns:210px 1fr}}
-.wa svg{width:100%;max-width:210px;margin:auto}
-.wa .av{margin:0 0 .6rem;border-color:#fff}
+.wa{background:linear-gradient(120deg,#075E54,#128C4A);color:#fff;display:grid;gap:1.4rem;padding:1.6rem 1.8rem;align-items:center}
+.wa::before,.wa::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.07);pointer-events:none}
+.wa::before{width:300px;aspect-ratio:1;right:-90px;top:-130px}
+.wa::after{width:170px;aspect-ratio:1;right:120px;bottom:-110px}
+.wa>*{position:relative}
+@media(min-width:700px){.wa{grid-template-columns:190px 1fr;gap:2rem;padding:2rem 2.4rem}}
+.wa svg{width:100%;max-width:190px;margin:auto}
 .wa h3{font-size:2rem}
-.wa p{opacity:.9}
+.wa p{opacity:.9;font-size:1.2rem}
 .acts{display:flex;gap:.8rem;flex-wrap:wrap}
 .acts .go{flex:1 1 200px;font-size:1.2rem;background:#25D366;color:#053}
 .acts .go.alt{background:transparent;color:#fff;border:2px solid #fff}
@@ -221,6 +215,67 @@ section::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1
 .contact a:hover{background:var(--gold);color:var(--night)}
 .contact b{display:block;font-family:var(--serif);font-size:1.5rem}
 footer{text-align:center;padding:3rem 1rem;border-top:1px solid rgba(240,185,75,.35);opacity:.8}
+@media(max-width:699px){
+body{font-size:1.05rem;line-height:1.6}
+nav{flex-wrap:nowrap;justify-content:flex-start;gap:1.2rem;padding:.6rem 1rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+.hero{min-height:88svh;padding:3.5rem 1rem}
+.tag{margin-top:1.3rem;font-size:1.15rem}
+.btns{margin-top:1.4rem}
+section{padding:3.4rem 1.2rem}
+h2{margin-bottom:1.4rem;font-size:clamp(1.9rem,8.5vw,2.6rem);gap:.8rem}
+.about{gap:1.6rem}
+.portrait{width:min(62%,210px);margin:auto}
+.about p{font-size:1.1rem;margin-bottom:.8rem}
+.fg{gap:1.8rem}
+.fg h3{font-size:1.75rem;margin-bottom:.7rem}
+.fg p{font-size:1.1rem;margin-bottom:.8rem}
+.paper{width:min(52%,200px);padding:1rem;box-shadow:10px 10px 0 var(--ruby),0 20px 40px rgba(0,0,0,.5)}
+.paper i{height:6px;margin:.55rem 0}
+.paper .stamp{font-size:.8rem;bottom:1rem}
+.qrart{width:min(56%,200px);box-shadow:-10px 10px 0 var(--peacock),0 20px 40px rgba(0,0,0,.5)}
+.qrart i{border-width:6px}
+.leaf .dir{min-height:270px}
+.dcard{width:min(86%,280px);padding:.75rem 1rem;border-radius:14px}
+.dcard b{font-size:1.2rem}
+.dcard small{font-size:.95rem}
+.dcard:nth-child(2){top:86px}
+.dcard:nth-child(3){top:172px}
+.steps{margin:2rem 0 1.2rem;gap:.8rem}
+.steps div{display:grid;grid-template-columns:2.2rem 1fr;column-gap:.8rem;align-items:center;padding:.8rem 1rem;font-size:1rem}
+.steps div::before{grid-row:1/3;font-size:2rem}
+.steps h4{font-size:1.15rem}
+.chips{gap:.5rem;margin-bottom:1.6rem}
+.chips span{padding:.2rem .8rem;font-size:.95rem}
+.fglinks{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:.8rem;margin-inline:-1.2rem;padding:.2rem 1.2rem .8rem;scroll-padding-inline:1.2rem;scrollbar-width:none}
+.fglinks::-webkit-scrollbar{display:none}
+.fglinks a{flex:0 0 68%;scroll-snap-align:start;padding:.9rem 1.1rem;font-size:1.1rem}
+.fglinks a small{font-size:.92rem}
+.sites a.row{padding:1.1rem .4rem}
+.row h3{font-size:1.55rem}
+.row .logo{width:2.7rem;height:2.7rem}
+.row p{font-size:1rem}
+.gal{grid-template-columns:repeat(2,1fr);gap:1rem}
+.arch:nth-child(2n){margin-top:1.4rem}
+.ctop{margin:-.5rem 0 1.4rem;gap:1rem}
+.lead{font-size:1.05rem}
+.socials{gap:1.1rem}
+.cover{height:60px}
+.av{width:72px;height:72px;margin-top:-36px;border-width:4px}
+.soc .body{padding:0 1.2rem 1.2rem}
+.soc h3{font-size:1.45rem;margin-top:.4rem}
+.soc .body p{font-size:1rem}
+.soc .body p:nth-of-type(2){display:none}
+.go{margin-top:.9rem;padding:.7rem 1rem}
+.soc .body .go{margin-top:1rem}
+.acts .go{margin-top:0}
+.wa{padding:1.2rem;gap:.9rem;grid-template-columns:72px 1fr}
+.wa svg{max-width:72px}
+.wa h3{font-size:1.35rem}
+.wa p{font-size:.9rem;white-space:nowrap}
+.acts .go{flex:1 1 100%;font-size:1.05rem}
+footer{padding:2rem 1rem}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -349,13 +404,12 @@ footer{text-align:center;padding:3rem 1rem;border-top:1px solid rgba(240,185,75,
 
 <section id="contact" lang="bn">
  <h2>যোগাযোগ <span lang="en" style="font-size:.5em;font-weight:400">Contact</span></h2>
- <p class="lead">আমাকে যেখানে সুবিধা, সেখানেই পাবেন। বোতামে ট্যাপ করলেই সরাসরি চলে যাবেন। <span lang="en">Tap any button to reach me.</span></p>
+ <div class="ctop"><p class="lead">আমাকে যেখানে সুবিধা, সেখানেই পাবেন। বোতামে ট্যাপ করলেই সরাসরি চলে যাবেন। <span lang="en">Tap any button to reach me.</span></p><div class="mini"><a class="mb ig" href="https://instagram.com/SaifulIslam.Chiam" aria-label="Instagram" title="Instagram"><i class="bi"><b class="m">I</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/instagram/ffffff" alt="" width="20" height="20" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i></a><a class="mb tt" href="https://tiktok.com/@SaifulIslam.Chiam" aria-label="TikTok" title="TikTok"><i class="bi"><b class="m">T</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/tiktok/ffffff" alt="" width="20" height="20" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i></a></div></div>
  <div class="socials">
   <article class="soc fb big"><div class="cover"></div><div class="body"><span class="av"><b class="m">S</b><img loading="lazy" decoding="async" src="assets/profile/facebook.png" alt="Saiful Islam Chiam" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></span><h3>Saiful Islam Chiam</h3><p>facebook.com/SaifulIslam.Chiam</p><p>আমার ফেসবুক প্রোফাইল · My Facebook profile</p><a class="go" href="https://facebook.com/SaifulIslam.Chiam"><i class="bi"><b class="m">f</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/facebook/ffffff" alt="" width="28" height="28" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i>ফেসবুকে যান · Open Facebook</a></div></article>
   <!-- EDIT: put your real X (Twitter) username in the two places below -->
   <article class="soc xx "><div class="cover"></div><div class="body"><span class="av"><b class="m">S</b><img loading="lazy" decoding="async" src="assets/profile/x.png" alt="Saiful Islam Chiam" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></span><h3>Saiful Islam Chiam</h3><p>@YOUR_X_ID</p><p>আমার X (টুইটার) · My X (Twitter)</p><a class="go" href="https://x.com/YOUR_X_ID"><i class="bi"><b class="m">X</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/x/ffffff" alt="" width="28" height="28" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i>X-এ যান · Open X</a></div></article>
-  <article class="soc wa big"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="110" r="98" fill="#ffffff22"/><path d="M58 95c-6 40 6 62 20 66h44c14-4 26-26 20-66-6-34-24-52-42-52s-36 18-42 52z" fill="#2B1B17"/><path d="M40 215c0-46 26-74 60-74s60 28 60 74z" fill="#FFF3D6"/><circle cx="100" cy="92" r="34" fill="#F2C9A5"/><path d="M64 90c0-28 16-46 38-46s36 16 36 44c-8-16-20-24-36-24s-28 8-38 26z" fill="#2B1B17"/><rect x="132" y="76" width="20" height="40" rx="6" fill="#06232E" transform="rotate(12 142 96)"/><path d="M160 74q12 20 0 40M172 66q20 28 0 56" stroke="#25D366" stroke-width="5" fill="none" stroke-linecap="round"/></svg><div><span class="av"><b class="m">S</b><img loading="lazy" decoding="async" src="assets/profile/whatsapp.png" alt="Saiful Islam Chiam" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></span><h3>সরাসরি কথা বলুন · Call or chat</h3><p>WhatsApp ও ফোন: 01610-622995</p><div class="acts"><a class="go" href="https://wa.me/8801610622995"><i class="bi"><b class="m">W</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/whatsapp/ffffff" alt="" width="28" height="28" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i>WhatsApp</a><a class="go alt" href="tel:01610622995">ফোন করুন · Call</a></div></div></article>
-  <div class="mini"><a class="mb ig" href="https://instagram.com/SaifulIslam.Chiam" aria-label="Instagram" title="Instagram"><i class="bi"><b class="m">I</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/instagram/ffffff" alt="" width="20" height="20" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i></a><a class="mb tt" href="https://tiktok.com/@SaifulIslam.Chiam" aria-label="TikTok" title="TikTok"><i class="bi"><b class="m">T</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/tiktok/ffffff" alt="" width="20" height="20" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i></a></div>
+  <article class="soc wa big"><svg viewBox="0 0 200 220" aria-hidden="true"><circle cx="100" cy="110" r="98" fill="#ffffff22"/><path d="M58 95c-6 40 6 62 20 66h44c14-4 26-26 20-66-6-34-24-52-42-52s-36 18-42 52z" fill="#2B1B17"/><path d="M40 215c0-46 26-74 60-74s60 28 60 74z" fill="#FFF3D6"/><circle cx="100" cy="92" r="34" fill="#F2C9A5"/><path d="M64 90c0-28 16-46 38-46s36 16 36 44c-8-16-20-24-36-24s-28 8-38 26z" fill="#2B1B17"/><rect x="132" y="76" width="20" height="40" rx="6" fill="#06232E" transform="rotate(12 142 96)"/><path d="M160 74q12 20 0 40M172 66q20 28 0 56" stroke="#25D366" stroke-width="5" fill="none" stroke-linecap="round"/></svg><div><h3>সরাসরি কথা বলুন · Call or chat</h3><p>WhatsApp ও ফোন: 01610-622995</p><div class="acts"><a class="go" href="https://wa.me/8801610622995"><i class="bi"><b class="m">W</b><img loading="lazy" decoding="async" src="https://cdn.simpleicons.org/whatsapp/ffffff" alt="" width="28" height="28" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></i>WhatsApp</a><a class="go alt" href="tel:01610622995">ফোন করুন · Call</a></div></div></article>
  </div>
  </section>
 </main>
