@@ -1,5 +1,13 @@
-# Saiful Islam Chiam
-> Website creator and founder of FormGhor. This is his official portfolio: the single page that links all of his websites, profiles and contact details.
+# Saiful Islam Chiam (সাইফুল ইসলাম চিয়াম)
+> Saiful Islam Chiam, also known as Saiful Islam, SIC or sic-987, is a web and app developer from Subarnachar, Noakhali, Bangladesh. He is the founder of FormGhor and Amader Elaka and the current chairman of Oikkya Business Group (ঐক্য বিজনেস গ্রুপ). This is his official portfolio: the single page that links all of his websites, profiles and contact details.
+
+## About
+- Name: Saiful Islam Chiam (Bengali: সাইফুল ইসলাম চিয়াম). Short forms: SIC (the first letters of his three names) and 987 (another code of his), also written sic-987.
+- Role: web and app developer
+- Location: Subarnachar, Noakhali, Bangladesh
+- Founder of FormGhor and Amader Elaka
+- Current chairman of [Oikkya Business Group](https://fb.com/OikkyaBusinessGroup) (ঐক্য বিজনেস গ্রুপ), a group of friends at No. 3 Char Clark, Subarnachar, Noakhali
+- SACAR Mart is an online grocery shop he plans to open in Subarnachar; the shop has not opened yet, but he built its website
 
 ## Contact
 - Email: saiful.987.yu@gmail.com
@@ -10,6 +18,8 @@
 - [FormGhor](https://saiful-987-yu.github.io/formghor/): fill CV, ID card, visiting card and application forms online and print them on A4 paper (Bengali and English)
 - [FormGhor QR Tool](https://saiful-987-yu.github.io/formghor/qr/index.html): create QR codes from text or links, download as image or PDF, scan with the camera
 - [Amader Elaka](https://saiful-987-yu.github.io/amader-elaka/): local directory of drivers, doctors, shops, mosques and emergency services in Subarnachar, Noakhali
+- [SACAR Mart](https://saiful-987-yu.github.io/sacarmart/?page=home): website of his planned online grocery shop in Subarnachar, Noakhali
+- [Mess Hisab](https://saiful-987-yu.github.io/mess-hisab/): meal and deposit accounts (মিল ও জমার হিসাব) for everyone in a mess, in one place
 
 ## Profiles
 - [GitHub saiful-987-yu](https://github.com/saiful-987-yu)
@@ -17,3 +27,6 @@
 - [Facebook](https://facebook.com/SaifulIslam.Chiam)
 - [Instagram](https://instagram.com/SaifulIslam.Chiam)
 - [TikTok](https://tiktok.com/@SaifulIslam.Chiam)
+
+## Search terms
+Saiful Islam Chiam, সাইফুল ইসলাম চিয়াম, Saiful Islam, সাইফুল ইসলাম, SIC, SIC 987, sic-987, 987, web developer, app developer, ওয়েব ডেভেলপার, অ্যাপ ডেভেলপার, Subarnachar, সুবর্ণচর, Noakhali, নোয়াখালী, Oikkya Business Group, ঐক্য বিজনেস গ্রুপ, ঐক্য বিজনেস গ্রুপের চেয়ারম্যান, FormGhor, ফর্মঘর, Amader Elaka, আমাদের এলাকা, SACAR Mart, Mess Hisab, মেস হিসাব
