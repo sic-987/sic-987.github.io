@@ -8,7 +8,7 @@
 5. Google Search Console-এ ওই ঠিকানা যোগ করে sitemap.xml জমা দিন।
 
 ## ছবি বদলানো
-assets/profile/ ফোল্ডারে facebook.png, instagram.png, tiktok.png, x.png, whatsapp.png, portrait.jpg নামে ছবি রাখুন। গ্যালারির ছবি assets/photos/photo-1.jpg থেকে photo-4.jpg।
+assets/profile/ ফোল্ডারে facebook.png, instagram.png, tiktok.png, x.png, whatsapp.png, saiful-islam-chiam.jpg নামে ছবি রাখুন। গ্যালারির ছবি assets/photos/saiful-islam-chiam-1.jpg থেকে saiful-islam-chiam-4.jpg।
 
 ## বদলাতে হবে
 index.html-এ `YOUR_X_ID` খুঁজে আপনার X ইউজারনেম বসান।
