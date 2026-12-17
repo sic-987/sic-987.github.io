@@ -40,7 +40,7 @@
 |---|---|---|
 | About-এর পাশের ছবি | `assets/profile/` | `saiful-islam-chiam.jpg` |
 | About-এর হালকা ছবি | `assets/profile/` | `saiful-islam-chiam-light.jpg` (৪৮০ px, ৪০ KB-র মধ্যে) |
-| কন্টাক্টের প্রোফাইল ছবি | `assets/profile/` | `facebook.png`, `x.png`, `instagram.png`, `tiktok.png`, `whatsapp.png` |
+| কন্টাক্টের প্রোফাইল ছবি (ফেসবুক ও অ্যাকাউন্ট কার্ড) | `assets/profile/` | `facebook.png`, `x.png` (না থাকলে "S" অক্ষর দেখায়) |
 | গ্যালারি | `assets/photos/` | `saiful-islam-chiam-1.jpg` থেকে `saiful-islam-chiam-20.jpg` |
 | গ্যালারি ১ নম্বরের হালকা ছবি (হিরোতেও লাগে) | `assets/photos/` | `saiful-islam-chiam-1-light.jpg` (৪৮০ px, ৪০ KB-র মধ্যে) |
 | প্রজেক্টের স্ক্রিনশট | `assets/projects/` | `formghor.jpg`, `qr-tool.jpg`, `amader-elaka.jpg` (তিনটাই ফোনের স্ক্রিনশট, ৬০০×১২০০ px, অনুপাত ১:২, ১৫০ KB-র মধ্যে। ফাইল থাকলে সাজানো নকশার জায়গায় স্ক্রিনশট দেখায়) |
@@ -50,11 +50,17 @@
 - ছবি আপলোডের আগে প্রায় **১২০০ px চওড়া** আর **২০০ KB**-এর মধ্যে করে নিন। বড় ছবি ধরলে সাইট ধীর লাগে।
 - ছবির ফাইলের নামে নাম থাকায় Google Images-এ খুঁজে পেতে সুবিধা হয়।
 
+## ZIP আপডেটের নিয়ম
+- ZIP-এ ছবির ফোল্ডারে (`assets/photos`, `assets/profile`, `assets/projects`) শুধু README থাকে। আপনার আসল ছবিগুলো গিটহাবে যেমন আছে তেমনই থাকবে, ZIP আপলোড করলে মুছে যায় না।
+- `assets/icons/` আর শেয়ার প্রিভিউ ছবি (`assets/profile/saiful-islam-chiam-share.jpg`) ZIP-এর ভিতরেই আছে।
+- নতুন ছবি দিলে শুধু ওই ফোল্ডারে ঠিক নামে আপলোড করুন, বাকি কিছু বদলাতে হবে না।
+
 ## কোথায় কী বদলাবেন
 `index.html` ফাইলে খুঁজে বদলান:
 - **ইমেইল ও WhatsApp নম্বর (মেসেজ ফর্ম):** ফাইলের শেষের `<script>` অংশে `E` আর `W` নামের দুটো লাইন, আর "বার্তা পাঠান" সেকশনের ইমেইল লেখা।
 - **সোশ্যাল লিংক:** যোগাযোগ সেকশনে, আর শেষের "আমার প্রোফাইল লিংক" সারিতে।
 - **ওয়েবসাইটের তালিকা:** `id="websites"` সেকশনে।
+- **SACAR Mart চালু হলে:** এখন "Coming soon" লেখা আছে। `index.html`-এ `SACAR` খুঁজে `Coming soon`, `soon` ট্যাগ আর "is not open yet" লেখাগুলো মুছে দিন। একই বদল `llms.txt` আর `application/ld+json` অংশেও করুন।
 - **পরিচয়ের লেখা:** `id="about"` সেকশনে।
 - **Google-এর তথ্য:** `<head>`-এর ভিতরে `application/ld+json` অংশ (নাম, জায়গা, প্রোফাইল, ছবি)।
 
@@ -73,3 +79,9 @@
 - সাইটের রং: গাঢ় নীল-সবুজ জমিন, সোনালি ও লাল আভা। প্রতিটা সেকশনের ব্যাকগ্রাউন্ড আলাদা, যাতে সীমারেখা বোঝা যায়।
 - মোবাইলে সবকিছু ছোট করে সাজানো, যাতে স্ক্রল কম লাগে।
 - ছবি লেখার পরে ধীরে লোড হয়, তাই সাইট দ্রুত খোলে।
+
+## আপলোডের পর চেক
+1. https://sic-987.github.io/ খুলে দেখুন নেভিগেশন, ছবি আর বাটন কাজ করছে।
+2. https://sic-987.github.io/sitemap.xml আর https://sic-987.github.io/robots.txt খুলছে কিনা দেখুন।
+3. Search Console-এ sitemap আবার জমা দিন, তারপর "Request indexing" দিন।
+4. Rich Results Test বা Search Console-এর Enhancements-এ Profile page আর Image metadata ঠিক আছে কিনা দেখুন।

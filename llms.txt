@@ -8,7 +8,7 @@
 - Founder of FormGhor and Amader Elaka
 - Skills: HTML, CSS, JavaScript, Google Sheets
 - Current chairman of [Oikkya Business Group](https://fb.com/OikkyaBusinessGroup) (ঐক্য বিজনেস গ্রুপ), a group of friends at No. 3 Char Clark, Subarnachar, Noakhali
-- SACAR Mart is an online grocery shop he plans to open in Subarnachar; the shop has not opened yet, but he built its website
+- SACAR Mart is an online grocery shop coming soon in Subarnachar; the shop has not opened yet, but he built its website
 
 ## Contact
 - Email: saiful.987.yu@gmail.com
@@ -21,7 +21,7 @@
 - [FormGhor](https://saiful-987-yu.github.io/formghor/): fill CV, ID card, visiting card and application forms online and print them on A4 paper (Bengali and English)
 - [FormGhor QR Tool](https://saiful-987-yu.github.io/formghor/qr/index.html): create QR codes from text or links, download as image or PDF, scan with the camera
 - [Amader Elaka](https://saiful-987-yu.github.io/amader-elaka/): local directory of drivers, doctors, shops, mosques and emergency services in Subarnachar, Noakhali
-- [SACAR Mart](https://saiful-987-yu.github.io/sacarmart/?page=home): website of his planned online grocery shop in Subarnachar, Noakhali
+- [SACAR Mart](https://saiful-987-yu.github.io/sacarmart/?page=home): coming soon. Website of his online grocery shop in Subarnachar, Noakhali. The shop is not open yet
 - [Mess Hisab](https://saiful-987-yu.github.io/mess-hisab/): meal and deposit accounts (মিল ও জমার হিসাব) for everyone in a mess, in one place
 
 ## Profiles
